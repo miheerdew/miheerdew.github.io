@@ -7,6 +7,7 @@ title: "Presentations"
 
 [**Bayesian Level Set Clustering**](resources/talk-slides/CMStat25-BALLET.pdf) presented at:
 
+- [2026 IISA Conference](https://www.intindstat.org/conference2026/index), Banaras Hindu University, Varanasi, India, Dec 2026 (pre-recorded online talk; [slides](resources/talk-slides/IISA2026-talk.pdf)).
 - [4th Bayesian Nonparametrics Networking Workshop](https://bnpnetworking2026.github.io/), July 2026, Seoul, South Korea.
 - [19th International Joint Conference CFE-CMStatistics](https://www.cmstatistics.org/CFECMStatistics2025/), Dec 2025 (online talk).
 
@@ -28,6 +29,7 @@ USA, June 2023.
 
 Other talks:
 
+- [**Robust Bayesian Clustering**](resources/talk-slides/BYU-Nov15.pdf). [Department of Statistics](https://statistics.byu.edu/), Brigham Young University, November 2026.
 - **Robust Bayesian Clustering**. [Department of Mathematics and Statistics](https://math.unm.edu/), University of New Mexico, October 2026.
 - **Bayesian Clustering**. Department of Applied Mathematics, The Maharaja Sayajirao University of Baroda, India, July 2026.
 - [**Analysis of Coarsened Liklihood using Large Deviation Asymptotics**](resources/talk-slides/IITB-Oct2023.pdf). [Department of Mathematics](https://www.math.iitb.ac.in/),  Indian Institute of Technology (IIT) Bombay, India, Oct 2023 (online).
