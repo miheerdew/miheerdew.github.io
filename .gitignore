@@ -9,3 +9,4 @@ _site
 miheerdew.github.io.Rproj
 
 **/*.quarto_ipynb
+/CV/source/.build
